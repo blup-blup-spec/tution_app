@@ -1,0 +1,31 @@
+# Root gitignore for tution_app
+
+# Firebase Sensitive Files (CRITICAL)
+tutor_guide/lib/firebase_options.dart
+tutor_guide/android/app/google-services.json
+tutor_guide/.firebaserc
+
+# Firebase CLI
+tutor_guide/firebase.json
+tutor_guide/firestore.indexes.json
+tutor_guide/firestore.rules
+
+# IDE and Tooling
+.idea/
+.agent/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Flutter/Dart
+tutor_guide/build/
+tutor_guide/.dart_tool/
+tutor_guide/.packages
+tutor_guide/.flutter-plugins
+tutor_guide/.flutter-plugins-dependencies
+tutor_guide/pubspec.lock
+
+# OS Files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#5a5afc",
+                "accent": "#10b981",
+                "background-light": "#f6f6f8",
+                "background-dark": "#121212",
+                "card-dark": "#1e1e1e"
+              },
+              fontFamily: {
+                "display": ["Lexend", "sans-serif"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }</script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display dark:text-slate-100 min-h-screen text-white">
+<div class="relative flex h-auto min-h-screen w-full max-w-[480px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden">
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-primary flex size-12 shrink-0 items-center justify-center cursor-pointer" data-icon="ArrowLeft" style="color: #5a5afc;">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">Create Account</h2>
+</div>
+<div class="px-6 pt-8 pb-4">
+<div class="w-16 h-16 bg-accent/20 rounded-2xl flex items-center justify-center mb-6" style="background-color: rgba(16, 185, 129, 0.2);">
+<span class="material-symbols-outlined text-accent text-4xl" style="color: #10b981;">auto_stories</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-bold leading-tight">Start your study journey</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal mt-2">Plan your way to success with our smart tools and personalized schedules.</p>
+</div>
+<form class="flex flex-col gap-4 px-6 py-4">
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Full Name</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">person</span>
+<input class="form-input flex w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white h-14 pl-12 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary transition-all dark:bg-card-dark" placeholder="Enter your name" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Email Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">mail</span>
+<input class="form-input flex w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white h-14 pl-12 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary transition-all dark:bg-card-dark" placeholder="e.g. name@student.edu" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">lock</span>
+<input class="form-input flex w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white h-14 pl-12 pr-12 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary transition-all dark:bg-card-dark" placeholder="Create a strong password" type="password"/>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 cursor-pointer">visibility</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-slate-700 dark:text-slate-300 text-sm font-semibold">Confirm Password</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400">lock_reset</span>
+<input class="form-input flex w-full rounded-xl border border-slate-200 dark:border-slate-800 bg-white h-14 pl-12 pr-4 text-slate-900 dark:text-white placeholder:text-slate-400 focus:border-primary focus:ring-1 focus:ring-primary transition-all dark:bg-card-dark" placeholder="Repeat your password" type="password"/>
+</div>
+</div>
+<div class="flex items-start gap-3 mt-2">
+<input class="mt-1 rounded border-slate-300 dark:border-slate-700 text-primary focus:ring-primary" id="terms" style="color: #5a5afc;" type="checkbox"/>
+<label class="text-sm text-slate-500 dark:text-slate-400" for="terms">I agree to the <span class="text-primary font-medium" style="color: #5a5afc;">Terms of Service</span> and <span class="text-primary font-medium" style="color: #5a5afc;">Privacy Policy</span>.</label>
+</div>
+<button class="mt-6 flex h-14 w-full items-center justify-center rounded-xl bg-primary text-white text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all" style="background-color: #5a5afc;">
+                Register
+            </button>
+</form>
+<div class="px-6 py-6 text-center">
+<p class="text-slate-500 dark:text-slate-400 text-sm">
+                Already have an account? 
+                <a class="text-accent font-bold ml-1" href="#" style="color: #10b981;">Log In</a>
+</p>
+</div>
+<div class="mt-auto px-6 pb-8">
+<div class="flex items-center gap-4 py-4">
+<div class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+<span class="text-xs font-bold text-slate-400 uppercase tracking-widest">Or sign up with</span>
+<div class="h-px flex-1 bg-slate-200 dark:bg-slate-800"></div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<button class="flex items-center justify-center gap-2 h-12 rounded-xl border border-slate-200 dark:border-slate-800 bg-white text-slate-700 dark:text-slate-200 font-medium dark:bg-card-dark">
+<img alt="Google Logo" class="w-5 h-5" data-alt="Google company icon for login" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3xeRp7941I9Jzri8XxBpiX2O4_E1BXlzB55yGw6SkiMRjefji5CI5M2X8tZaEpSgjQ0lyrccReq9vrsQFxuToSTlF3E2lXc6MAzJIKyhZyrCRGKkl95IjJ7IlhuiUySXj-R-o9yeDlli2hCezx87I52Ex7LqAu7O5fZiZDDmfwf9JtiX2QSPWKER1arzSyYxPVzO0G7XbgaqvK4aiZeWv5BzSQ3rkeFYJ4DMj9AGPnxSqoknaB5Ewzo8-zes4xZx-4f_LqS0vW2E"/>
+                    Google
+                </button>
+<button class="flex items-center justify-center gap-2 h-12 rounded-xl border border-slate-200 dark:border-slate-800 bg-white text-slate-700 dark:text-slate-200 font-medium dark:bg-card-dark">
+<span class="material-symbols-outlined text-black dark:text-white">ios</span>
+                    Apple
+                </button>
+</div>
+</div>
+</div>
+</body></html>

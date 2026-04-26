@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Study Planner - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5a5afc",
+                        "accent": "#10b981",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#121212",
+                        "card-dark": "#1e1e1e"
+                    },
+                    fontFamily: {
+                        "display": ["Lexend"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Lexend', sans-serif; }
+        .material-symbols-outlined { font-size: 24px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen bg-background-dark">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto dark:bg-slate-900 shadow-xl overflow-x-hidden bg-background-dark">
+<!-- Header -->
+<div class="flex items-center p-4 pb-2 justify-between border-b border-slate-100 dark:border-slate-800">
+<div class="text-slate-600 dark:text-slate-400 flex size-12 shrink-0 items-center justify-start cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">My Profile</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Profile Section -->
+<div class="flex p-6 flex-col items-center">
+<div class="relative group">
+<div class="bg-primary/10 rounded-full p-1 border-2 border-primary/20">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-32 w-32" data-alt="Professional portrait of a young male student smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCmFdLfjc9bYmtbt8zLzU2BZU8C-v6b-yrxUSqoBLk9ysAUIYpFZEYe7rAt3-TIn0TqJ1D3uMfw_iS3X-_CXWooiMhjMCmp0GJNszjzzGWO_aMCelC5Ib4ay5-W4PGzXEiFcsLaVzcnbcseXUjU535uMajyEHuPQ2JvYQfIKtGMY_8fOESC07SUzztBV2fuik4uzp55CZjM84o9806bm0GcVG2CywQnEu2ECrmqWptt3Wn1YaNlO4adPHs_n6ylqLZwYYCwSNFgj70");'>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 bg-accent text-white p-1.5 rounded-full border-4 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-sm block" style="font-size: 16px;">edit</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h1 class="text-slate-900 dark:text-slate-100 text-2xl font-bold tracking-tight">Alex Rivera</h1>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Computer Science Major • Year 3</p>
+<div class="mt-2 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-accent/10 text-accent">
+<span class="w-1.5 h-1.5 rounded-full bg-accent mr-1.5"></span>
+                    Premium Student
+                </div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-3 gap-3 px-4 py-2">
+<div class="flex flex-col gap-1 rounded-xl p-3 items-center text-center border border-slate-100 dark:border-slate-800 bg-card-dark">
+<p class="text-primary tracking-tight text-xl font-bold leading-tight">128</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase font-bold tracking-wider">Hours</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-3 items-center text-center border border-slate-100 dark:border-slate-800 bg-card-dark">
+<p class="text-accent tracking-tight text-xl font-bold leading-tight">42</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase font-bold tracking-wider">Streaks</p>
+</div>
+<div class="flex flex-col gap-1 rounded-xl p-3 items-center text-center border border-slate-100 dark:border-slate-800 bg-card-dark">
+<p class="text-primary tracking-tight text-xl font-bold leading-tight">3.8</p>
+<p class="text-slate-500 dark:text-slate-400 text-[10px] uppercase font-bold tracking-wider">GPA</p>
+</div>
+</div>
+<!-- Academic Goals Section -->
+<div class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Academic Goals</h3>
+<button class="text-primary text-sm font-semibold">Edit</button>
+</div>
+<div class="space-y-4">
+<div class="p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm bg-card-dark">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">Final Thesis Draft</p>
+<p class="text-xs text-slate-500 italic">Deadline: Dec 15</p>
+</div>
+<span class="text-accent material-symbols-outlined">check_circle</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-accent h-full w-[75%]"></div>
+</div>
+<div class="flex justify-between mt-2">
+<p class="text-[10px] text-slate-400 font-medium">75% Complete</p>
+<p class="text-[10px] text-slate-400 font-medium">12/16 Chapters</p>
+</div>
+</div>
+<div class="p-4 rounded-xl border border-slate-100 dark:border-slate-800 shadow-sm bg-card-dark">
+<div class="flex justify-between items-start mb-2">
+<div>
+<p class="font-bold text-slate-800 dark:text-slate-200">Master Python AI</p>
+<p class="text-xs text-slate-500 italic">Continuous Learning</p>
+</div>
+<span class="text-primary/40 material-symbols-outlined">pending</span>
+</div>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[30%]"></div>
+</div>
+<div class="flex justify-between mt-2">
+<p class="text-[10px] text-slate-400 font-medium">30% Complete</p>
+<p class="text-[10px] text-slate-400 font-medium">3/10 Modules</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Account Management -->
+<div class="px-4 pb-20">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-4">Account</h3>
+<div class="divide-y divide-slate-100 dark:divide-slate-800 border-y border-slate-100 dark:border-slate-800">
+<a class="flex items-center justify-between py-4 group" href="#">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg text-primary bg-card-dark">
+<span class="material-symbols-outlined">person</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Personal Info</p>
+<p class="text-xs text-slate-500">Name, Email, Phone</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-primary transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between py-4 group" href="#">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg text-accent bg-card-dark">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Notifications</p>
+<p class="text-xs text-slate-500">Study alerts, reminders</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-accent transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between py-4 group" href="#">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg dark:bg-slate-800 text-slate-500 bg-card-dark">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div>
+<p class="text-sm font-semibold text-slate-800 dark:text-slate-200">Privacy &amp; Security</p>
+<p class="text-xs text-slate-500">Password, 2FA, data</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-300 group-hover:text-slate-600 transition-colors">chevron_right</span>
+</a>
+<a class="flex items-center justify-between py-4 group text-red-500" href="#">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center size-10 rounded-lg dark:bg-red-900/10 bg-card-dark">
+<span class="material-symbols-outlined">logout</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Sign Out</p>
+</div>
+</div>
+</a>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md flex gap-2 border-t border-slate-100 dark:border-slate-800 backdrop-blur-md px-4 pb-6 pt-3 z-50 bg-background-dark/95">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_today</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Planner</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">timer</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Focus</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<p class="text-[10px] font-bold leading-normal tracking-wide">Profile</p>
+</a>
+</div>
+</div>
+</body></html>
